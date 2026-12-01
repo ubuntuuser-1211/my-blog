@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我是如何搭建这个博客的 - 我的个人博客</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title"><a href="../index.html">我的个人博客</a></h1>
+      <nav>
+        <a href="../index.html">首页</a>
+        <a href="../about.html">关于我</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="post-content">
+      <h1>我是如何搭建这个博客的</h1>
+      <div class="post-meta">2026-12-01 · 技术</div>
+      <p>这个博客没有使用任何复杂的框架，就是最朴素的 HTML + CSS，纯手写。</p>
+      <h2>为什么选择静态页面？</h2>
+      <p>静态页面加载快、不需要服务器后端、也没有安全漏洞要操心。对于个人博客来说完全够用。</p>
+      <h2>部署在哪里？</h2>
+      <p>代码托管在 GitHub 上，使用 <strong>GitHub Pages</strong> 提供免费的静态网站托管。每次推送代码到仓库，网站就会自动更新。</p>
+      <p>访问地址形如：<code>https://用户名.github.io/仓库名/</code>，任何人都可以直接访问。</p>
+      <h2>如何添加新文章？</h2>
+      <p>在 <code>posts/</code> 目录下新建一个 HTML 文件，仿照现有文章的模板写好，然后在首页 <code>index.html</code> 的文章列表里加一个链接即可。</p>
+      <p>整个网站的成本为零，只有域名（如果以后想买自定义域名的话）才需要花钱。</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 我的个人博客 · 由 GitHub Pages 强力驱动</p>
+    </div>
+  </footer>
+</body>
+</html>
